@@ -8,4 +8,4 @@
 - MORE TO COME
 
 
-### After connecting the DS18B20, follow the [next guide](https://github.com/mortea15/BrewSource/wiki/Setup-Guide) to start monitoring!
+### After connecting the DS18B20, follow the [next guide](https://github.com/mortea15/BrewSource-RPi/wiki/Setup-Guide) to start monitoring!
